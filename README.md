@@ -29,9 +29,9 @@ Me mantengo en formación constante en temas **machine learning, deep learning, 
 
 ## 🐾 Pokémon del día  
 <!-- POKEMON -->
-![Simisear](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/514.png)
+![Crawdaunt](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/342.png)
 
-*Pokémon del día: **Simisear***
+*Pokémon del día: **Crawdaunt***
 <!-- END POKEMON -->
 
 

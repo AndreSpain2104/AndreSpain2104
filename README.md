@@ -29,9 +29,9 @@ Me mantengo en formación constante en temas **machine learning, deep learning, 
 
 ## 🐾 Pokémon del día  
 <!-- POKEMON -->
-![Crawdaunt](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/342.png)
+![Palossand](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/770.png)
 
-*Pokémon del día: **Crawdaunt***
+*Pokémon del día: **Palossand***
 <!-- END POKEMON -->
 
 

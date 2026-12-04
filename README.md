@@ -29,9 +29,9 @@ Me mantengo en formación constante en temas **machine learning, deep learning, 
 
 ## 🐾 Pokémon del día  
 <!-- POKEMON -->
-![Swanna](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/581.png)
+![Foongus](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/590.png)
 
-*Pokémon del día: **Swanna***
+*Pokémon del día: **Foongus***
 <!-- END POKEMON -->
 
 

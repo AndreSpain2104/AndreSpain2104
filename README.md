@@ -29,9 +29,9 @@ Me mantengo en formación constante en temas **machine learning, deep learning, 
 
 ## 🐾 Pokémon del día  
 <!-- POKEMON -->
-![Gogoat](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/673.png)
+![Machop](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/66.png)
 
-*Pokémon del día: **Gogoat***
+*Pokémon del día: **Machop***
 <!-- END POKEMON -->
 
 

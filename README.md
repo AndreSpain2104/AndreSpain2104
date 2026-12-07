@@ -29,9 +29,9 @@ Me mantengo en formación constante en temas **machine learning, deep learning, 
 
 ## 🐾 Pokémon del día  
 <!-- POKEMON -->
-![Machop](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/66.png)
+![Igglybuff](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/174.png)
 
-*Pokémon del día: **Machop***
+*Pokémon del día: **Igglybuff***
 <!-- END POKEMON -->
 
 

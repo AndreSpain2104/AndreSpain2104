@@ -29,9 +29,9 @@ Me mantengo en formación constante en temas **machine learning, deep learning, 
 
 ## 🐾 Pokémon del día  
 <!-- POKEMON -->
-![Igglybuff](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/174.png)
+![Haunter](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/93.png)
 
-*Pokémon del día: **Igglybuff***
+*Pokémon del día: **Haunter***
 <!-- END POKEMON -->
 
 

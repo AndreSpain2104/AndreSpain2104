@@ -29,9 +29,9 @@ Me mantengo en formación constante en temas **machine learning, deep learning, 
 
 ## 🐾 Pokémon del día  
 <!-- POKEMON -->
-![Haunter](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/93.png)
+![Donphan](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/232.png)
 
-*Pokémon del día: **Haunter***
+*Pokémon del día: **Donphan***
 <!-- END POKEMON -->
 
 

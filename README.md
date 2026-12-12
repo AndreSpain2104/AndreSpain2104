@@ -29,9 +29,9 @@ Me mantengo en formación constante en temas **machine learning, deep learning, 
 
 ## 🐾 Pokémon del día  
 <!-- POKEMON -->
-![Clefable](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/36.png)
+![Urshifu-single-strike](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/892.png)
 
-*Pokémon del día: **Clefable***
+*Pokémon del día: **Urshifu-single-strike***
 <!-- END POKEMON -->
 
 

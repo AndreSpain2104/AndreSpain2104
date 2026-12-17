@@ -29,9 +29,9 @@ Me mantengo en formación constante en temas **machine learning, deep learning, 
 
 ## 🐾 Pokémon del día  
 <!-- POKEMON -->
-![Latias](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/380.png)
+![Gible](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/443.png)
 
-*Pokémon del día: **Latias***
+*Pokémon del día: **Gible***
 <!-- END POKEMON -->
 
 

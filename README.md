@@ -29,9 +29,9 @@ Me mantengo en formación constante en temas **machine learning, deep learning, 
 
 ## 🐾 Pokémon del día  
 <!-- POKEMON -->
-![Gible](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/443.png)
+![Gulpin](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/316.png)
 
-*Pokémon del día: **Gible***
+*Pokémon del día: **Gulpin***
 <!-- END POKEMON -->
 
 

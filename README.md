@@ -29,9 +29,9 @@ Me mantengo en formación constante en temas **machine learning, deep learning, 
 
 ## 🐾 Pokémon del día  
 <!-- POKEMON -->
-![Eternatus](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/890.png)
+![Krookodile](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/553.png)
 
-*Pokémon del día: **Eternatus***
+*Pokémon del día: **Krookodile***
 <!-- END POKEMON -->
 
 

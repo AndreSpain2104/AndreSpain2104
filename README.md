@@ -29,9 +29,9 @@ Me mantengo en formación constante en temas **machine learning, deep learning, 
 
 ## 🐾 Pokémon del día  
 <!-- POKEMON -->
-![Krookodile](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/553.png)
+![Linoone](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/264.png)
 
-*Pokémon del día: **Krookodile***
+*Pokémon del día: **Linoone***
 <!-- END POKEMON -->
 
 

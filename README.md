@@ -29,9 +29,9 @@ Me mantengo en formación constante en temas **machine learning, deep learning, 
 
 ## 🐾 Pokémon del día  
 <!-- POKEMON -->
-![Mantyke](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/458.png)
+![Serperior](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/497.png)
 
-*Pokémon del día: **Mantyke***
+*Pokémon del día: **Serperior***
 <!-- END POKEMON -->
 
 

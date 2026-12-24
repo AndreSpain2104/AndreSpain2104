@@ -29,9 +29,9 @@ Me mantengo en formación constante en temas **machine learning, deep learning, 
 
 ## 🐾 Pokémon del día  
 <!-- POKEMON -->
-![Serperior](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/497.png)
+![Grookey](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/810.png)
 
-*Pokémon del día: **Serperior***
+*Pokémon del día: **Grookey***
 <!-- END POKEMON -->
 
 

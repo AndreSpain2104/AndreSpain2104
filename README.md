@@ -29,9 +29,9 @@ Me mantengo en formación constante en temas **machine learning, deep learning, 
 
 ## 🐾 Pokémon del día  
 <!-- POKEMON -->
-![Fraxure](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/611.png)
+![Poliwhirl](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/61.png)
 
-*Pokémon del día: **Fraxure***
+*Pokémon del día: **Poliwhirl***
 <!-- END POKEMON -->
 
 

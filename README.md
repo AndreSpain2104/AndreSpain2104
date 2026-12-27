@@ -29,9 +29,9 @@ Me mantengo en formación constante en temas **machine learning, deep learning, 
 
 ## 🐾 Pokémon del día  
 <!-- POKEMON -->
-![Poliwhirl](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/61.png)
+![Morpeko-full-belly](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/877.png)
 
-*Pokémon del día: **Poliwhirl***
+*Pokémon del día: **Morpeko-full-belly***
 <!-- END POKEMON -->
 
 

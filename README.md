@@ -29,9 +29,9 @@ Me mantengo en formación constante en temas **machine learning, deep learning, 
 
 ## 🐾 Pokémon del día  
 <!-- POKEMON -->
-![Morpeko-full-belly](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/877.png)
+![Ponyta](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/77.png)
 
-*Pokémon del día: **Morpeko-full-belly***
+*Pokémon del día: **Ponyta***
 <!-- END POKEMON -->
 
 

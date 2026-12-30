@@ -29,9 +29,9 @@ Me mantengo en formación constante en temas **machine learning, deep learning, 
 
 ## 🐾 Pokémon del día  
 <!-- POKEMON -->
-![Sceptile](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/254.png)
+![Sandile](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/551.png)
 
-*Pokémon del día: **Sceptile***
+*Pokémon del día: **Sandile***
 <!-- END POKEMON -->
 
 

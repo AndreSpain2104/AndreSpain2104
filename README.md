@@ -29,9 +29,9 @@ Me mantengo en formación constante en temas **machine learning, deep learning, 
 
 ## 🐾 Pokémon del día  
 <!-- POKEMON -->
-![Sandile](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/551.png)
+![Whiscash](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/340.png)
 
-*Pokémon del día: **Sandile***
+*Pokémon del día: **Whiscash***
 <!-- END POKEMON -->
 
 

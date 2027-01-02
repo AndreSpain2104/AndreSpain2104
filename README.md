@@ -29,9 +29,9 @@ Me mantengo en formación constante en temas **machine learning, deep learning, 
 
 ## 🐾 Pokémon del día  
 <!-- POKEMON -->
-![Regigigas](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/486.png)
+![Calyrex](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/898.png)
 
-*Pokémon del día: **Regigigas***
+*Pokémon del día: **Calyrex***
 <!-- END POKEMON -->
 
 
